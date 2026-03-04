@@ -1,0 +1,44 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# SQLite database (personal data, large)
+data/*.db
+data/*.db-shm
+data/*.db-wal
+
+# Screenshots & test images
+*.png
+*.jpg
+
+# Test/temp scripts
+test-*.js
+update.py
+query.js
+query_urls.js
+latest_scraped_prices.txt
+
+# Playwright browser cache
+playwright-report/
+test-results/

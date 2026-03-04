@@ -1,0 +1,38 @@
+{
+    "manifest_version": 3,
+    "name": "SastaSabse Extension",
+    "version": "1.0",
+    "description": "Auth-aware grocery scraper and cart automation for SastaSabse.",
+    "permissions": [
+        "tabs",
+        "scripting",
+        "cookies"
+    ],
+    "host_permissions": [
+        "http://localhost/*",
+        "https://blinkit.com/*",
+        "https://www.blinkit.com/*",
+        "https://www.zepto.com/*",
+        "https://www.zeptonow.com/*",
+        "https://www.bigbasket.com/*",
+        "https://www.flipkart.com/*",
+        "https://www.amazon.in/*"
+    ],
+    "background": {
+        "service_worker": "background.js"
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "http://localhost:5173/*",
+                "http://localhost:5174/*"
+            ],
+            "js": [
+                "bridge.js"
+            ]
+        }
+    ],
+    "action": {
+        "default_title": "SastaSabse is active"
+    }
+}
