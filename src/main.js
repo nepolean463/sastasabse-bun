@@ -934,9 +934,18 @@ window.selectAllProducts = async (select) => {
 };
 
 window.deleteProduct = async (id) => {
-  if (!confirm('Delete this product?')) return;
-  try { await api.deleteProduct(id); await fetchProducts(); renderApp(); }
-  catch (err) { alert(err.message); }
+  if (!confirm('Delete this product and all its price history?')) return;
+  try {
+    await api.deleteProduct(id);
+    // Clean up local state for the deleted product
+    delete state.productUrls[id];
+    delete state.selectedVariants[id];
+    // Refresh products, URLs and comparison data
+    await Promise.all([fetchProducts(), fetchAllUrls(), fetchCompare()]);
+    renderApp();
+  } catch (err) {
+    alert('Delete failed: ' + err.message);
+  }
 };
 
 window.runDemoData = async () => {

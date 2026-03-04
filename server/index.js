@@ -57,21 +57,34 @@ app.put('/api/products/:id', (req, res) => {
 
 app.delete('/api/products/:id', (req, res) => {
     const id = req.params.id;
-    const dbTransaction = db.transaction(() => {
-        db.prepare('DELETE FROM price_snapshots WHERE product_id = ?').run(id);
-
-        // Also clean up alerts and alert matches
-        const alerts = db.prepare('SELECT id FROM alerts WHERE product_id = ?').all(id);
-        for (const al of alerts) {
-            db.prepare('DELETE FROM alert_matches WHERE alert_id = ?').run(al.id);
+    try {
+        const product = db.prepare('SELECT id, name FROM products WHERE id = ?').get(id);
+        if (!product) {
+            return res.status(404).json({ success: false, error: 'Product not found' });
         }
-        db.prepare('DELETE FROM alerts WHERE product_id = ?').run(id);
 
-        db.prepare('DELETE FROM product_urls WHERE product_id = ?').run(id);
-        db.prepare('DELETE FROM products WHERE id = ?').run(id);
-    });
-    dbTransaction();
-    res.json({ success: true });
+        db.transaction(() => {
+            // 1. Delete alert_matches first (references alerts)
+            const alerts = db.prepare('SELECT id FROM alerts WHERE product_id = ?').all(id);
+            for (const al of alerts) {
+                db.prepare('DELETE FROM alert_matches WHERE alert_id = ?').run(al.id);
+            }
+            // 2. Delete alerts (references products)
+            db.prepare('DELETE FROM alerts WHERE product_id = ?').run(id);
+            // 3. Delete price snapshots (references products)
+            db.prepare('DELETE FROM price_snapshots WHERE product_id = ?').run(id);
+            // 4. Delete product URLs (references products)
+            db.prepare('DELETE FROM product_urls WHERE product_id = ?').run(id);
+            // 5. Finally delete the product itself
+            db.prepare('DELETE FROM products WHERE id = ?').run(id);
+        })();
+
+        console.log(`[DELETE] Product "${product.name}" (id=${id}) deleted successfully.`);
+        res.json({ success: true, deleted_id: id });
+    } catch (err) {
+        console.error(`[DELETE] Failed to delete product id=${id}:`, err.message);
+        res.status(500).json({ success: false, error: err.message });
+    }
 });
 
 // ─── Product URLs (Direct Product Page Links) ───────────────────────────────
