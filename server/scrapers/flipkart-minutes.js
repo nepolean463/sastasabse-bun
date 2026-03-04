@@ -33,9 +33,13 @@ export class FlipkartMinutesScraper extends BaseScraper {
 
     async scrapeDirectUrl(url) {
         try {
-            // Ensure URL is for HYPERLOCAL (Flipkart Minutes / Grocery)
+            // Use the URL as-is to preserve the exact variant (pid) specified.
+            // Do NOT replace marketplace=FLIPKART with HYPERLOCAL — doing so causes
+            // Flipkart to show a different (often much smaller/cheaper) variant than
+            // the one identified by the pid in the URL.
+            // Only add HYPERLOCAL if no marketplace param exists at all.
             let targetUrl = url;
-            if (!targetUrl.includes('marketplace=HYPERLOCAL')) {
+            if (!targetUrl.includes('marketplace=')) {
                 targetUrl += (targetUrl.includes('?') ? '&' : '?') + 'marketplace=HYPERLOCAL';
             }
 
