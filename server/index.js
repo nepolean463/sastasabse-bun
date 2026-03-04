@@ -683,10 +683,12 @@ app.post('/api/import', (req, res) => {
 
     try {
         db.transaction(() => {
-            // Option: Clear existing data for a clean restore
+            // Clear existing data in dependency order (leaf tables first) to avoid FK violations
+            db.prepare('DELETE FROM alert_matches').run();
+            db.prepare('DELETE FROM alerts').run();
             db.prepare('DELETE FROM product_urls').run();
+            db.prepare('DELETE FROM price_snapshots').run();
             db.prepare('DELETE FROM products').run();
-            db.prepare('DELETE FROM price_snapshots').run(); // prices become invalid if product IDs change
 
             const insertProduct = db.prepare(`
                 INSERT INTO products (name, search_terms, brand_preferences, category, target_price, quantity, is_active)
