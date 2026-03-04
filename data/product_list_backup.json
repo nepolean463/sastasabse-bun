@@ -1,0 +1,960 @@
+{
+    "version": "1.0",
+    "exported_at": "2026-03-04T19:08:19.230Z",
+    "data": [
+        {
+            "id": 1,
+            "name": "Sonamasuri Brown Rice",
+            "search_terms": "sonamasuri brown rice organic",
+            "brand_preferences": "Organic Tattva",
+            "category": "rice",
+            "target_price": 100,
+            "quantity": "1 kg",
+            "is_active": 0,
+            "created_at": "2026-03-01 15:28:16",
+            "updated_at": "2026-03-03 17:52:46",
+            "variants": []
+        },
+        {
+            "id": 2,
+            "name": "Rice 5KG",
+            "search_terms": "basmati rice 5kg long grain",
+            "brand_preferences": "Daawat,Fortune,Charminar,India Gate",
+            "category": "rice",
+            "target_price": null,
+            "quantity": "5 kg",
+            "is_active": 1,
+            "created_at": "2026-03-01 15:28:16",
+            "updated_at": "2026-03-04 18:53:02",
+            "variants": [
+                {
+                    "id": 292,
+                    "product_id": 2,
+                    "platform": "blinkit",
+                    "url": "https://blinkit.com/prn/daawat-rozana-super-basmati-rice-medium-grain/prid/10974",
+                    "variant_label": "Daawat Rozana Super Basmati Rice 5Kg",
+                    "created_at": "2026-03-04 18:53:46",
+                    "is_enabled": 1,
+                    "auto_click": ""
+                },
+                {
+                    "id": 293,
+                    "product_id": 2,
+                    "platform": "zepto",
+                    "url": "https://www.zepto.com/pn/daawat-rozana-mogra-rice/pvid/8d9a353f-2365-447a-b5bd-13240cb5350b",
+                    "variant_label": "Daawat Rozana Mogra Rice, 5 kg",
+                    "created_at": "2026-03-04 18:53:46",
+                    "is_enabled": 1,
+                    "auto_click": "5 kg"
+                },
+                {
+                    "id": 294,
+                    "product_id": 2,
+                    "platform": "bigbasket",
+                    "url": "https://www.bigbasket.com/pd/40075197/daawat-basmati-rice-rozana-super-90-5-kg/?nc=as",
+                    "variant_label": "Daawat Rozana Super Basmati Rice 5Kg",
+                    "created_at": "2026-03-04 18:53:46",
+                    "is_enabled": 1,
+                    "auto_click": ""
+                },
+                {
+                    "id": 295,
+                    "product_id": 2,
+                    "platform": "flipkart",
+                    "url": "https://www.flipkart.com/daawat-rozana-super-basmati-rice-medium-grain/p/itm896102b1273b2?pid=RICEUC2Y2FPTSNU9&marketplace=FLIPKART&lid=LSTRICEUC2Y2FPTSNU9IVPFRD&hl_lid=LSTRICEUC2Y2FPTSNU9SPV933&q=Daawat+Rozana+Super+Basmati+Rice+&fm=Search&pageUID=1772650185188",
+                    "variant_label": "Daawat Rozana Super Basmati Rice 5Kg",
+                    "created_at": "2026-03-04 18:53:46",
+                    "is_enabled": 1,
+                    "auto_click": ""
+                },
+                {
+                    "id": 296,
+                    "product_id": 2,
+                    "platform": "amazon",
+                    "url": "https://www.amazon.in/Daawat-Rozana-Super-Basmati-Rice/dp/B075754F89/ref=sr_1_3_in_f3_wg_fs_sspa?almBrandId=ctnow&dib=eyJ2IjoiMSJ9.OBrk0mSXUjTPsV1B0FVSyGOOrra9LvxxpFhQ4Dgk3mtjJzWafIJh8UAiiHsgFx9SE4i01jD756Wmm8Sv8cNSJzBL_TUFHJwR-0mg6zllnaXl_cUo69e4b3cLl6JPpg_NnZ1nHNYKKcx69QkIwc3ZNE1CSUpYteLel41QIPpVnHN5myL9A00QfBwGEWNVws6GwcwAGqMsoMoxTK3FIPWX3BnIGjR9wpuD8JU1AX2c-7aHK0fhgwcK6RHcxTSHOFSqwCrPDKG3l9U5Gyf43arGLpzClGRKSWjHQpCPHoKNm1A.xEiNzH8oBPv_0oMFAuWlp8uIRJ3BwVSDwMDswQr7IsQ&dib_tag=se&fpw=alm&keywords=daawat%2Brice&nsdOptOutParam=true&qid=1772650106&s=nowstore&sr=1-3-spons&aref=HpKGLOYgsO&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1",
+                    "variant_label": "Daawat Rozana Super Basmati Rice 5Kg",
+                    "created_at": "2026-03-04 18:53:46",
+                    "is_enabled": 1,
+                    "auto_click": ""
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "name": "Mogra Rice",
+            "search_terms": "mogra rice medium grain basmati",
+            "brand_preferences": "Daawat Rozana,Fortune",
+            "category": "rice",
+            "target_price": null,
+            "quantity": "1 kg",
+            "is_active": 0,
+            "created_at": "2026-03-01 15:28:16",
+            "updated_at": "2026-03-03 17:52:46",
+            "variants": []
+        },
+        {
+            "id": 4,
+            "name": "Mustard Oil",
+            "search_terms": "fortune mustard oil 1 litre",
+            "brand_preferences": "Fortune",
+            "category": "oil",
+            "target_price": 175,
+            "quantity": "1 L",
+            "is_active": 0,
+            "created_at": "2026-03-01 15:28:16",
+            "updated_at": "2026-03-04 18:23:39",
+            "variants": [
+                {
+                    "id": 262,
+                    "product_id": 4,
+                    "platform": "blinkit",
+                    "url": "https://blinkit.com/prn/fortune-premium-kachi-ghani-pure-mustard-oil-910-g/prid/15907",
+                    "variant_label": "",
+                    "created_at": "2026-03-04 11:11:32",
+                    "is_enabled": 1,
+                    "auto_click": ""
+                },
+                {
+                    "id": 263,
+                    "product_id": 4,
+                    "platform": "zepto",
+                    "url": "https://www.zepto.com/pn/fortune-kachi-ghani-mustard-oil-bottle/pvid/d442ea2f-fd6c-45c9-8a02-44b6c9e74361",
+                    "variant_label": "fortune",
+                    "created_at": "2026-03-04 11:11:32",
+                    "is_enabled": 0,
+                    "auto_click": "1L"
+                },
+                {
+                    "id": 264,
+                    "product_id": 4,
+                    "platform": "bigbasket",
+                    "url": "https://www.bigbasket.com/pd/276756/fortune-fortune-premium-kachi-ghani-pure-mustard-oil-1l-pet-bottle/",
+                    "variant_label": "",
+                    "created_at": "2026-03-04 11:11:32",
+                    "is_enabled": 1,
+                    "auto_click": ""
+                },
+                {
+                    "id": 265,
+                    "product_id": 4,
+                    "platform": "flipkart",
+                    "url": "https://www.flipkart.com/fortune-premium-kachi-ghani-pure-mustard-oil-pet-bottle/p/itm0af4b553d6f2c?pid=EDOET83CVGZJEVB5&marketplace=HYPERLOCAL",
+                    "variant_label": "",
+                    "created_at": "2026-03-04 11:11:32",
+                    "is_enabled": 1,
+                    "auto_click": ""
+                },
+                {
+                    "id": 266,
+                    "product_id": 4,
+                    "platform": "amazon",
+                    "url": "https://www.amazon.in/Fortune-Kachi-Ghani-Pure-Mustard/dp/B0757631XR/ref=sr_1_6_in_f3_0o_fs?crid=3N29N7HPY2E48&dib=eyJ2IjoiMSJ9.aOeV7xgtzt0UXZXe-GfOneenCpsX5Di0PO7X9OQvoQZGUaHc4L82aKfHrOz1X9IWJj9t7ud2HDnZUt1N-B8-Zex4RLkSJe-OxlCo0-TSynAu4eDDT1POAZR1xY-fLdIS-lxI7HH-7kaTyu5aACJqA0eG8cZOXk6x7LjoBdZeuHUujLcMpAjom5T2V9K9pyxwuO5ZXHtQrYTwa1k6QbIrC9JS0jRSg1B5xzZ8Fyy8JEEDYjkmuKdNhSe9ezepgaQ1Rx40bSwW07ZiTg8Ip6qPcZ-PbVseS-F5j3LRWHNKwvg.D3ZzriXFqfBA_5aTB0vIGGgXzEYQCoIqabXIEeLvASU&dib_tag=se&keywords=fortune+mustard+oil+1+litre&nsdOptOutParam=true&qid=1772341123&sprefix=forutune+mustard+%2Caps%2C384&sr=8-6",
+                    "variant_label": "",
+                    "created_at": "2026-03-04 11:11:32",
+                    "is_enabled": 1,
+                    "auto_click": ""
+                }
+            ]
+        },
+        {
+            "id": 5,
+            "name": "Fortune Soya Health Refined Soyabean Oil",
+            "search_terms": "fortune soya oil 1 litre refined",
+            "brand_preferences": "Fortune",
+            "category": "oil",
+            "target_price": null,
+            "quantity": "1 L",
+            "is_active": 0,
+            "created_at": "2026-03-01 15:28:16",
+            "updated_at": "2026-03-04 18:34:04",
+            "variants": [
+                {
+                    "id": 274,
+                    "product_id": 5,
+                    "platform": "blinkit",
+                    "url": "https://blinkit.com/prn/fortune-soya-health-refined-soyabean-oil/prid/52",
+                    "variant_label": "1 kg",
+                    "created_at": "2026-03-04 18:32:41",
+                    "is_enabled": 1,
+                    "auto_click": ""
+                },
+                {
+                    "id": 275,
+                    "product_id": 5,
+                    "platform": "blinkit",
+                    "url": "https://blinkit.com/prn/fortune-soya-health-refined-soyabean-oil/prid/703994",
+                    "variant_label": "750 g",
+                    "created_at": "2026-03-04 18:32:41",
+                    "is_enabled": 1,
+                    "auto_click": ""
+                },
+                {
+                    "id": 276,
+                    "product_id": 5,
+                    "platform": "blinkit",
+                    "url": "https://blinkit.com/prn/fortune-sunlite-refined-sunflower-oil-800-g/prid/43",
+                    "variant_label": "800 g",
+                    "created_at": "2026-03-04 18:32:41",
+                    "is_enabled": 1,
+                    "auto_click": ""
+                },
+                {
+                    "id": 277,
+                    "product_id": 5,
+                    "platform": "bigbasket",
+                    "url": "https://www.bigbasket.com/pd/100647221/fortune-rice-bran-oil-1-l-pouch/?nc=cl-prod-list&t_pos_sec=1&t_pos_item=1&t_s=Rice+Bran+Health+Physically+Refined+Oil",
+                    "variant_label": "870 g - Pouch",
+                    "created_at": "2026-03-04 18:32:41",
+                    "is_enabled": 1,
+                    "auto_click": "870 g - Pouch"
+                },
+                {
+                    "id": 278,
+                    "product_id": 5,
+                    "platform": "flipkart",
+                    "url": "https://www.flipkart.com/fortune-soya-health-refined-soyabean-oil-pouch/p/itm02c0a242f0642?pid=EDOHEXDTFW6FFD4G&lid=LSTEDOHEXDTFW6FFD4GWOABUE&marketplace=HYPERLOCAL&shopId=del_084_wh_hl_01&pageUID=1772648824887",
+                    "variant_label": "Fortune refine 750g",
+                    "created_at": "2026-03-04 18:32:41",
+                    "is_enabled": 1,
+                    "auto_click": ""
+                },
+                {
+                    "id": 279,
+                    "product_id": 5,
+                    "platform": "flipkart",
+                    "url": "https://www.flipkart.com/fortune-health-physically-refined-rice-bran-oil-pouch/p/itm5dc66a808b689?pid=EDOEUHJZKS56TYBX&lid=LSTEDOEUHJZKS56TYBXXIAW8E&hl_lid=&marketplace=HYPERLOCAL&fm=eyJ3dHAiOiJyZWNvIiwicHJwdCI6InBwIiwibWlkIjoicHJvZHVjdFJlY29tbWVuZGF0aW9uL3NpbWlsYXIifQ%3D%3D&pageUID=1772648861117",
+                    "variant_label": "870 g",
+                    "created_at": "2026-03-04 18:32:41",
+                    "is_enabled": 1,
+                    "auto_click": ""
+                },
+                {
+                    "id": 280,
+                    "product_id": 5,
+                    "platform": "amazon",
+                    "url": "https://www.amazon.in/Fortune-Refined-Soyabean-Fortified-Vitamins/dp/B0FP2Z1NSP/ref=sr_1_1_in_f3_wg_fs?almBrandId=ctnow&dib=eyJ2IjoiMSJ9.exlGvpXzEKdeeClvrWU4kHU9THRkSECzwTXkQEQCSIV0xQ7uF0sg0BmEulUFL9P-204rqiGxzZ8GQpARpYhJ__lHj6IH5Cwd3EYbjjB7rpu4GptzUNB2xq1gGTZunTXlJHEeg0UrHDckMWY2fwNYxm3TYpjESgyR6xJuva2fifJ-k8HJ6ZVM0Lae2gFGvgxDnLY2PODzCwkh1W1lJMQgYERay8nCjHkw83_rSSZYpIDpZd_tolrcK8gVj-F98SOUuJewGPGe1FUWxZxumzaceGOnjxZYf5xoOWOB28w3ScM.QDHNxs3tJx_YWBIlk6d_Xpj1mJ1W1u626iva7trUlzw&dib_tag=se&fpw=alm&keywords=fortune+soya+oil+1+litre+refined&nsdOptOutParam=true&qid=1772569618&s=nowstore&sr=1-1",
+                    "variant_label": "750g",
+                    "created_at": "2026-03-04 18:32:41",
+                    "is_enabled": 1,
+                    "auto_click": ""
+                }
+            ]
+        },
+        {
+            "id": 6,
+            "name": "Coriander Leaves",
+            "search_terms": "fresh coriander leaves dhaniya",
+            "brand_preferences": null,
+            "category": "vegetables",
+            "target_price": null,
+            "quantity": "1 bunch",
+            "is_active": 0,
+            "created_at": "2026-03-01 15:28:16",
+            "updated_at": "2026-03-03 17:52:46",
+            "variants": []
+        },
+        {
+            "id": 7,
+            "name": "Cumin Seeds",
+            "search_terms": "cumin seeds jeera whole",
+            "brand_preferences": null,
+            "category": "spices",
+            "target_price": null,
+            "quantity": "100 g",
+            "is_active": 0,
+            "created_at": "2026-03-01 15:28:16",
+            "updated_at": "2026-03-03 17:52:46",
+            "variants": []
+        },
+        {
+            "id": 8,
+            "name": "Coriander Seeds",
+            "search_terms": "coriander seeds dhania whole",
+            "brand_preferences": null,
+            "category": "spices",
+            "target_price": null,
+            "quantity": "100 g",
+            "is_active": 0,
+            "created_at": "2026-03-01 15:28:16",
+            "updated_at": "2026-03-03 17:52:46",
+            "variants": []
+        },
+        {
+            "id": 9,
+            "name": "Guntur Red Chillies",
+            "search_terms": "guntur red chilli stemless dry",
+            "brand_preferences": null,
+            "category": "spices",
+            "target_price": null,
+            "quantity": "100 g",
+            "is_active": 0,
+            "created_at": "2026-03-01 15:28:16",
+            "updated_at": "2026-03-03 17:52:46",
+            "variants": []
+        },
+        {
+            "id": 10,
+            "name": "Turmeric Powder",
+            "search_terms": "turmeric powder haldi",
+            "brand_preferences": null,
+            "category": "spices",
+            "target_price": null,
+            "quantity": "100 g",
+            "is_active": 0,
+            "created_at": "2026-03-01 15:28:16",
+            "updated_at": "2026-03-03 17:52:46",
+            "variants": []
+        },
+        {
+            "id": 11,
+            "name": "Fine Gram Flour (Besan)",
+            "search_terms": "gram flour besan",
+            "brand_preferences": "Fortune",
+            "category": "flour",
+            "target_price": null,
+            "quantity": "1 kg",
+            "is_active": 0,
+            "created_at": "2026-03-01 15:28:16",
+            "updated_at": "2026-03-04 10:43:15",
+            "variants": [
+                {
+                    "id": 133,
+                    "product_id": 11,
+                    "platform": "blinkit",
+                    "url": "https://blinkit.com/prn/fortune-100-chana-dal-besan/prid/13",
+                    "variant_label": "Fortune 1KG",
+                    "created_at": "2026-03-03 11:24:28",
+                    "is_enabled": 1,
+                    "auto_click": "1KG"
+                },
+                {
+                    "id": 134,
+                    "product_id": 11,
+                    "platform": "blinkit",
+                    "url": "https://blinkit.com/prn/fortune-100-chana-dal-besan/prid/32966",
+                    "variant_label": "Fortune 500Gm",
+                    "created_at": "2026-03-03 11:24:28",
+                    "is_enabled": 1,
+                    "auto_click": "500gm"
+                },
+                {
+                    "id": 135,
+                    "product_id": 11,
+                    "platform": "zepto",
+                    "url": "https://www.zepto.com/pn/fortune-besan/pvid/1a091cc5-bcde-4ba9-aa49-c81cf27efa72",
+                    "variant_label": "Fortune 1Kg",
+                    "created_at": "2026-03-03 11:24:28",
+                    "is_enabled": 1,
+                    "auto_click": "1Kg"
+                },
+                {
+                    "id": 136,
+                    "product_id": 11,
+                    "platform": "zepto",
+                    "url": "https://www.zepto.com/pn/fortune-besan/pvid/66ba554d-5f06-47ba-91fd-50ba62096bec",
+                    "variant_label": "Fortune 500gm",
+                    "created_at": "2026-03-03 11:24:28",
+                    "is_enabled": 1,
+                    "auto_click": "500gm"
+                },
+                {
+                    "id": 137,
+                    "product_id": 11,
+                    "platform": "bigbasket",
+                    "url": "https://www.bigbasket.com/pd/30005415/fortune-chana-besan-made-from-100-chana-dal-100-taste-1-kg-pouch/?nc=cl-prod-list&t_pos_sec=1&t_pos_item=1&t_s=Besan",
+                    "variant_label": "Fortune 1Kg",
+                    "created_at": "2026-03-03 11:24:28",
+                    "is_enabled": 1,
+                    "auto_click": "1Kg"
+                },
+                {
+                    "id": 138,
+                    "product_id": 11,
+                    "platform": "bigbasket",
+                    "url": "https://www.bigbasket.com/pd/30005415/fortune-chana-besan-made-from-100-chana-dal-100-taste-1-kg-pouch/?nc=cl-prod-list&t_pos_sec=1&t_pos_item=1&t_s=Besan",
+                    "variant_label": "Fortune 500 gm",
+                    "created_at": "2026-03-03 11:24:28",
+                    "is_enabled": 1,
+                    "auto_click": "500g m"
+                },
+                {
+                    "id": 139,
+                    "product_id": 11,
+                    "platform": "flipkart",
+                    "url": "https://www.flipkart.com/fortune-besan/p/itmetefhhdrhpfge?pid=FLRETEFHZHCFSEDD&lid=LSTFLRETEFHZHCFSEDD1FAC0Y&marketplace=HYPERLOCAL&shopId=del_084_wh_hl_01&pageUID=1772536435555",
+                    "variant_label": "Fortune 1Kg",
+                    "created_at": "2026-03-03 11:24:28",
+                    "is_enabled": 1,
+                    "auto_click": "1Kg"
+                },
+                {
+                    "id": 140,
+                    "product_id": 11,
+                    "platform": "amazon",
+                    "url": "https://www.amazon.in/Fortune-Besan-1kg/dp/B015MJI4BU/ref=sr_1_5_in_f3_wg_fs?almBrandId=ctnow&crid=6SV97H9DJHMH&dib=eyJ2IjoiMSJ9.gITq3boFB1y7ESViQ1HX07nNY8V4oX7flMOy-iqgBNS8zgcfOYxKaZf_wFwnZJASM6VgdpTd4gDb4emsJG9UGh4qA3taVi-MoiYLER-op14j79IVzk1u5E6lePxVjxHADImIQxCBoYOCo6U47OGwKO7Oinpw_9ng9QWIXpCZVwaOXmQHhNLVDvbYKNtVYc29YQ68wdr8j1dDBrneQ-UvbSku4lbWBvnd5x7Ovo1gfCzDdFdHXCGTB0DA878o926iaTJUlGUT-Par45ZA1B9WRo5qXPD2ociXQRgo5WJrNAs.sHeP9U6x1a8LnFN18ozDBBfzpQCflYUvIER0JxTL-Xw&dib_tag=se&fpw=alm&keywords=besan&qid=1772536494&s=nowstore&sprefix=besa%2Cnowstore%2C356&sr=1-5&th=1",
+                    "variant_label": "Fortune 1Kg",
+                    "created_at": "2026-03-03 11:24:28",
+                    "is_enabled": 1,
+                    "auto_click": "1Kg"
+                },
+                {
+                    "id": 141,
+                    "product_id": 11,
+                    "platform": "amazon",
+                    "url": "https://www.amazon.in/Fortune-Besan-500g/dp/B00E785XFS/ref=sr_1_4_in_f3_wg_fs?almBrandId=ctnow&crid=6SV97H9DJHMH&dib=eyJ2IjoiMSJ9.gITq3boFB1y7ESViQ1HX07nNY8V4oX7flMOy-iqgBNS8zgcfOYxKaZf_wFwnZJASM6VgdpTd4gDb4emsJG9UGh4qA3taVi-MoiYLER-op14j79IVzk1u5E6lePxVjxHADImIQxCBoYOCo6U47OGwKO7Oinpw_9ng9QWIXpCZVwaOXmQHhNLVDvbYKNtVYc29YQ68wdr8j1dDBrneQ-UvbSku4lbWBvnd5x7Ovo1gfCzDdFdHXCGTB0DA878o926iaTJUlGUT-Par45ZA1B9WRo5qXPD2ociXQRgo5WJrNAs.sHeP9U6x1a8LnFN18ozDBBfzpQCflYUvIER0JxTL-Xw&dib_tag=se&fpw=alm&keywords=besan&qid=1772536494&s=nowstore&sprefix=besa%2Cnowstore%2C356&sr=1-4",
+                    "variant_label": "Fortune 500gm",
+                    "created_at": "2026-03-03 11:24:28",
+                    "is_enabled": 1,
+                    "auto_click": "500gm"
+                }
+            ]
+        },
+        {
+            "id": 12,
+            "name": "Wheat Flour Atta",
+            "search_terms": "aashirvaad atta wheat flour 1kg",
+            "brand_preferences": "Aashirvaad",
+            "category": "flour",
+            "target_price": null,
+            "quantity": "1 kg",
+            "is_active": 0,
+            "created_at": "2026-03-01 15:28:16",
+            "updated_at": "2026-03-04 18:24:34",
+            "variants": [
+                {
+                    "id": 267,
+                    "product_id": 12,
+                    "platform": "blinkit",
+                    "url": "https://blinkit.com/prn/aashirvaad-organic-atta/prid/436304",
+                    "variant_label": "aashirvaad-organic-atta",
+                    "created_at": "2026-03-04 18:23:28",
+                    "is_enabled": 1,
+                    "auto_click": ""
+                },
+                {
+                    "id": 268,
+                    "product_id": 12,
+                    "platform": "zepto",
+                    "url": "https://www.zepto.com/pn/aashirvaad-organic-truly-organic-whole-wheat-atta-0-maida/pvid/d7ab0955-f1a3-44cc-a849-fa43a4bee931",
+                    "variant_label": "aashirvaad-organic-truly-organic-whole-wheat-atta",
+                    "created_at": "2026-03-04 18:23:28",
+                    "is_enabled": 1,
+                    "auto_click": "1 kg"
+                },
+                {
+                    "id": 269,
+                    "product_id": 12,
+                    "platform": "bigbasket",
+                    "url": "https://www.bigbasket.com/pd/40202315/aashirvaad-natures-super-foods-organic-atta-1-kg/?nc=cl-prod-list&t_pos_sec=1&t_pos_item=9&t_s=Organic+Whole+Wheat+Atta",
+                    "variant_label": "aashirvaad-natures-super-foods-organic-atta",
+                    "created_at": "2026-03-04 18:23:28",
+                    "is_enabled": 1,
+                    "auto_click": "1 kg"
+                },
+                {
+                    "id": 270,
+                    "product_id": 12,
+                    "platform": "bigbasket",
+                    "url": "https://www.bigbasket.com/pd/40099241/bb-royal-bb-royal-chakki-fresh-wheat-atta-1-kg-1-kg/?nc=cl-prod-list&t_pos_sec=1&t_pos_item=1&t_s=Wheat+Flour%252F+Chakki+Atta+-+Fortified",
+                    "variant_label": "bb-royal-bb-royal-chakki-fresh-wheat-atta",
+                    "created_at": "2026-03-04 18:23:28",
+                    "is_enabled": 1,
+                    "auto_click": "1 kg"
+                },
+                {
+                    "id": 271,
+                    "product_id": 12,
+                    "platform": "flipkart",
+                    "url": "https://www.flipkart.com/organic-tattva-whole-wheat-flour-chakki-atta/p/itmc49494b562c06?pid=FLRH7SGGJQKQZZ32&lid=LSTFLRH7SGGJQKQZZ32W32PIB&marketplace=HYPERLOCAL&shopId=del_084_wh_hl_01&pageUID=1772648026715",
+                    "variant_label": "Organic Tattva",
+                    "created_at": "2026-03-04 18:23:28",
+                    "is_enabled": 1,
+                    "auto_click": "1000 g"
+                },
+                {
+                    "id": 272,
+                    "product_id": 12,
+                    "platform": "amazon",
+                    "url": "https://www.amazon.in/24-Mantra-Organic-Wholewheat-Premium/dp/B00L926I5Y/ref=sr_1_33_in_f3_wg_fs_sspa?almBrandId=ctnow&crid=LWE5R6HBGXFG&dib=eyJ2IjoiMSJ9.mNaCB44ZXMlf-PElARb6mJNRSDmyMiQmp13ZA-WA14KgWgMD3RyPWnnRqLAeCuQkCCKTuxlK2GI4EH6mDyTefYVvX6hCbGZmY3Ka85VX5JpDNzW4c4vyPVNk5-340PcJejWsjNVLl8q-Kow9ZlTbrRxKN0rQsGGilB-C2QliWGYVHWff5TpxxYPH4pbJ07pT-zkeMpGHq734kWA5PkBRVUtBddpcmH_uckEIbvJiiTCK3KZFt8EgyUjaNCPJ5BANKkjqw55MIHG21vUbstdCwRJ5ur2KmrUiZqQv2yFNl8k.t50562Dr_3ugCXs4n0IhM4HXZJgmohiuZt_F7qy2gEk&dib_tag=se&fpw=alm&keywords=atta&qid=1772648458&s=nowstore&sprefix=atta%2Cnowstore%2C353&sr=1-33-spons&aref=yhbCHS7yOP&sp_csd=d2lkZ2V0TmFtZT1zcF9idGY&th=1",
+                    "variant_label": "24-Mantra-Organic-Wholewheat-Premium",
+                    "created_at": "2026-03-04 18:23:28",
+                    "is_enabled": 1,
+                    "auto_click": "1 Kg"
+                },
+                {
+                    "id": 273,
+                    "product_id": 12,
+                    "platform": "amazon",
+                    "url": "https://www.amazon.in/Aashirvaad-Atta-High-Protein-1kg/dp/B0FPGD9RV8/ref=sr_1_28_in_f3_wg_fs?almBrandId=ctnow&crid=LWE5R6HBGXFG&dib=eyJ2IjoiMSJ9.mNaCB44ZXMlf-PElARb6mJNRSDmyMiQmp13ZA-WA14KgWgMD3RyPWnnRqLAeCuQkCCKTuxlK2GI4EH6mDyTefYVvX6hCbGZmY3Ka85VX5JpDNzW4c4vyPVNk5-340PcJejWsjNVLl8q-Kow9ZlTbrRxKN0rQsGGilB-C2QliWGYVHWff5TpxxYPH4pbJ07pT-zkeMpGHq734kWA5PkBRVUtBddpcmH_uckEIbvJiiTCK3KZFt8EgyUjaNCPJ5BANKkjqw55MIHG21vUbstdCwRJ5ur2KmrUiZqQv2yFNl8k.t50562Dr_3ugCXs4n0IhM4HXZJgmohiuZt_F7qy2gEk&dib_tag=se&fpw=alm&keywords=atta&qid=1772648458&s=nowstore&sprefix=atta%2Cnowstore%2C353&sr=1-28",
+                    "variant_label": "Aashirvaad-Atta-High-Protein-",
+                    "created_at": "2026-03-04 18:23:28",
+                    "is_enabled": 1,
+                    "auto_click": "1 kg"
+                }
+            ]
+        },
+        {
+            "id": 13,
+            "name": "Coffee Nesface & Tata",
+            "search_terms": "nescafe classic coffee",
+            "brand_preferences": "Nestl\u00e9,Nescafe",
+            "category": "beverages",
+            "target_price": null,
+            "quantity": "1 pack",
+            "is_active": 0,
+            "created_at": "2026-03-01 15:28:16",
+            "updated_at": "2026-03-04 10:43:15",
+            "variants": [
+                {
+                    "id": 221,
+                    "product_id": 13,
+                    "platform": "blinkit",
+                    "url": "https://blinkit.com/prn/nescafe-classic-100-pure-instant-coffee-powder-24-g/prid/13966",
+                    "variant_label": "Nescafe 24 g",
+                    "created_at": "2026-03-03 19:18:22",
+                    "is_enabled": 1,
+                    "auto_click": ""
+                },
+                {
+                    "id": 222,
+                    "product_id": 13,
+                    "platform": "blinkit",
+                    "url": "https://blinkit.com/prn/nescafe-classic-100-pure-instant-coffee-powder/prid/243",
+                    "variant_label": "Nescafe 90g",
+                    "created_at": "2026-03-03 19:18:22",
+                    "is_enabled": 1,
+                    "auto_click": ""
+                },
+                {
+                    "id": 223,
+                    "product_id": 13,
+                    "platform": "blinkit",
+                    "url": "https://blinkit.com/prn/nescafe-classic-100-pure-instant-coffee-powder-180-g/prid/211796",
+                    "variant_label": "nescafe 180g",
+                    "created_at": "2026-03-03 19:18:22",
+                    "is_enabled": 1,
+                    "auto_click": ""
+                },
+                {
+                    "id": 224,
+                    "product_id": 13,
+                    "platform": "blinkit",
+                    "url": "https://blinkit.com/prn/nescafe-classic-100-pure-instant-coffee-powder-45-g/prid/72914",
+                    "variant_label": "Nescafe 45 g",
+                    "created_at": "2026-03-03 19:18:22",
+                    "is_enabled": 1,
+                    "auto_click": ""
+                },
+                {
+                    "id": 225,
+                    "product_id": 13,
+                    "platform": "zepto",
+                    "url": "https://www.zepto.com/pn/nescafe-classic-instant-coffee-powder-pure-coffee/pvid/8c7eb119-6eec-49d1-a70f-d758647d8b1b",
+                    "variant_label": "Nescafe 24g",
+                    "created_at": "2026-03-03 19:18:22",
+                    "is_enabled": 1,
+                    "auto_click": ""
+                },
+                {
+                    "id": 226,
+                    "product_id": 13,
+                    "platform": "zepto",
+                    "url": "https://www.zepto.com/pn/nescafe-classic-instant-coffee-powder-pure-coffee/pvid/817dd990-1675-4e6b-88f9-fdc865cb2801",
+                    "variant_label": "Nescafe 45g",
+                    "created_at": "2026-03-03 19:18:22",
+                    "is_enabled": 1,
+                    "auto_click": ""
+                },
+                {
+                    "id": 227,
+                    "product_id": 13,
+                    "platform": "bigbasket",
+                    "url": "https://www.bigbasket.com/pd/267376/nescafe-classic-100-pure-instant-coffee-25-g-jar/?nc=cl-prod-list&t_pos_sec=1&t_pos_item=2&t_s=Classic+Instant+Coffee+Powder",
+                    "variant_label": "Nescafe 24g",
+                    "created_at": "2026-03-03 19:18:22",
+                    "is_enabled": 1,
+                    "auto_click": ""
+                },
+                {
+                    "id": 228,
+                    "product_id": 13,
+                    "platform": "bigbasket",
+                    "url": "https://www.bigbasket.com/pd/267376/nescafe-classic-100-pure-instant-coffee-25-g-jar/?nc=cl-prod-list&t_pos_sec=1&t_pos_item=2&t_s=Classic+Instant+Coffee+Powder",
+                    "variant_label": "Nescafe 90 g",
+                    "created_at": "2026-03-03 19:18:22",
+                    "is_enabled": 1,
+                    "auto_click": "90 g"
+                },
+                {
+                    "id": 229,
+                    "product_id": 13,
+                    "platform": "bigbasket",
+                    "url": "https://www.bigbasket.com/pd/267376/nescafe-classic-100-pure-instant-coffee-25-g-jar/?nc=cl-prod-list&t_pos_sec=1&t_pos_item=2&t_s=Classic+Instant+Coffee+Powder",
+                    "variant_label": "Nescafe 180 g",
+                    "created_at": "2026-03-03 19:18:22",
+                    "is_enabled": 1,
+                    "auto_click": "180 g"
+                },
+                {
+                    "id": 230,
+                    "product_id": 13,
+                    "platform": "flipkart",
+                    "url": "https://www.flipkart.com/nescafe-classic-coffee-powder-jar-100-pure-instant/p/itm9d7afcc2d9b32?pid=CFEEX3YXGRAHPX8J&lid=LSTCFEEX3YXGRAHPX8JWGH3AH&marketplace=HYPERLOCAL&shopId=del_084_wh_hl_01&pageUID=1772480097748",
+                    "variant_label": "Nescafe 24g",
+                    "created_at": "2026-03-03 19:18:22",
+                    "is_enabled": 1,
+                    "auto_click": ""
+                },
+                {
+                    "id": 231,
+                    "product_id": 13,
+                    "platform": "flipkart",
+                    "url": "https://www.flipkart.com/nescafe-classic-coffee-powder-jar-100-pure-instant/p/itm9d7afcc2d9b32?pid=CFEERBCWS3EUU7AV&marketplace=HYPERLOCAL&lid=LSTCFEERBCWS3EUU7AV8CYVZG&pageUID=1772480097748",
+                    "variant_label": "Nescafe 45g",
+                    "created_at": "2026-03-03 19:18:22",
+                    "is_enabled": 1,
+                    "auto_click": ""
+                },
+                {
+                    "id": 232,
+                    "product_id": 13,
+                    "platform": "flipkart",
+                    "url": "https://www.flipkart.com/nescafe-classic-coffee-powder-jar-100-pure-instant/p/itma583e2ae5afac?pid=CFEEU6ZF82KXT48Y&marketplace=HYPERLOCAL&lid=LSTCFEEU6ZF82KXT48YF48ASU&pageUID=1772480097748",
+                    "variant_label": "Nescafe 90g",
+                    "created_at": "2026-03-03 19:18:22",
+                    "is_enabled": 1,
+                    "auto_click": ""
+                },
+                {
+                    "id": 233,
+                    "product_id": 13,
+                    "platform": "amazon",
+                    "url": "https://www.amazon.in/NESCAFE-Classic-Instant-Robusta-Roasted/dp/B01C5IX1PA/ref=sr_1_8_in_f3_wg_fs?almBrandId=ctnow&crid=I2APZF78C3FD&dib=eyJ2IjoiMSJ9.GzRTayLk4qf97hlzq0XI8sAHNH-nDSib-BPeIoZ7VZIA7k2aYcI7aOmG44XoCjcj9f0WcduAdnJFyHMGonf7P-Pgu5W9nrdX_eL6FLq4fzgKoWEJMh3qQAKo9c3kWZQTTRuSRhIFWut9QZNNZJlpD6XvHo-pRCL_E8Yxuf3Sz-HSLa5N3UzfAbIxFzGof1UGT_ms9niCrrG95ZAelfTg7NG21G93vFyRFyukxL8C9rR_OaoKSGcSvQHjf1omTj8Oz8QkNBLBudCjTjW8edzvLRT2r6g3XeQEUHS6ioBi74M._KwyZGkhhp7VQFoRK74qRN4foSzzbf8zcdHWOCTiexk&dib_tag=se&fpw=alm&keywords=coffee+powder+in+fresh+24g&qid=1772480210&s=nowstore&sprefix=coffee+powder+in+fresh+24g%2Cnowstore%2C346&sr=1-8",
+                    "variant_label": "Nescafe  45g",
+                    "created_at": "2026-03-03 19:18:22",
+                    "is_enabled": 1,
+                    "auto_click": ""
+                },
+                {
+                    "id": 234,
+                    "product_id": 13,
+                    "platform": "amazon",
+                    "url": "https://www.amazon.in/Tata-Coffee-Gold-100-Original/dp/B09P8VB1QC/ref=sr_1_2_in_f3_wg_fs_sspa?almBrandId=ctnow&crid=2RU2BH1JFJEA5&dib=eyJ2IjoiMSJ9.5VfUSAOX6vO0CSERqdMfP-e2s0Crob7VeWyQWwzeFHaW6WAp5bQ4dzjo5Jf1z8W_PLUP39ckimfN1DRdmUh51w64OovbxSO-CR4CSS3TazX331MmCEdD32G2CvZ5g7HkO5ciLLPaC1RxvqAwAmZK1pP1vRjT1h1Cdpe_k3BNLo9Kj9rauzZb_cUs2Dm5eedhXKP5BtKxRNlQxExNkrR_Qlzif8KML62tcvSTy4ZaAXdCaCZdVi2dLL-XZbshOUJzvf4KIl0nl9OXoNpi1AjeHb1tksH3X5VIQSRX69wb_8A.ujFA72D63miVoPwDuReduT8lxneCLslXQ5C0TVSyyAI&dib_tag=se&fpw=alm&keywords=coffee&qid=1772532423&s=nowstore&sprefix=%2Cnowstore%2C356&sr=1-2-spons&aref=f6mZuAnxEw&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1",
+                    "variant_label": "Tata Gold 50 g",
+                    "created_at": "2026-03-03 19:18:22",
+                    "is_enabled": 1,
+                    "auto_click": ""
+                }
+            ]
+        },
+        {
+            "id": 14,
+            "name": "Dish Wash",
+            "search_terms": "vim dish wash liquid gel bar",
+            "brand_preferences": "Vim",
+            "category": "cleaning",
+            "target_price": null,
+            "quantity": "1 pack",
+            "is_active": 0,
+            "created_at": "2026-03-01 15:28:16",
+            "updated_at": "2026-03-04 18:23:36",
+            "variants": [
+                {
+                    "id": 257,
+                    "product_id": 14,
+                    "platform": "blinkit",
+                    "url": "https://blinkit.com/prn/vim-lemon-dishwash-gel-900-ml/prid/254597",
+                    "variant_label": "VIM 900 ml",
+                    "created_at": "2026-03-04 11:11:21",
+                    "is_enabled": 1,
+                    "auto_click": "900 ml"
+                },
+                {
+                    "id": 258,
+                    "product_id": 14,
+                    "platform": "zepto",
+                    "url": "https://www.zepto.com/pn/vim-lemon-dishwash-liquid-gel-refill-pouch/pvid/5cb4755f-8fb2-4e2e-9ef3-1fcfea5efc9e",
+                    "variant_label": "VIM 900 ml",
+                    "created_at": "2026-03-04 11:11:21",
+                    "is_enabled": 0,
+                    "auto_click": "900ml"
+                },
+                {
+                    "id": 259,
+                    "product_id": 14,
+                    "platform": "bigbasket",
+                    "url": "https://www.bigbasket.com/pd/40001181/vim-dishwash-liquid-gel-lemon-900-ml-refill-pouch/?nc=as",
+                    "variant_label": "VIM 900 ml",
+                    "created_at": "2026-03-04 11:11:21",
+                    "is_enabled": 1,
+                    "auto_click": "900 ml"
+                },
+                {
+                    "id": 260,
+                    "product_id": 14,
+                    "platform": "flipkart",
+                    "url": "https://www.flipkart.com/vim-liquid-pouch-core-dish-cleaning-gel/p/itmcaf8913f810ba?pid=DCGFXC8KEAGXZCFK&marketplace=FLIPKART&lid=LSTDCGFXC8KEAGXZCFKUDAUSC&hl_lid=LSTDCGFXC8KEAGXZCFKQ61AIB&q=vim+dishwash+liquid&fm=search-autosuggest&pageUID=1772535809214",
+                    "variant_label": "VIM 2L",
+                    "created_at": "2026-03-04 11:11:21",
+                    "is_enabled": 1,
+                    "auto_click": "2L"
+                },
+                {
+                    "id": 261,
+                    "product_id": 14,
+                    "platform": "amazon",
+                    "url": "amazon.in/Vim-Dishwash-Gel-Lemon/dp/B01G8J7H34/ref=sr_1_5_in_f3_wg_fs?almBrandId=ctnow&crid=KHPE0RIDEXIN&dib=eyJ2IjoiMSJ9.LL5Ghn6Q0aZzc_NrjScmkLbdaelcUxNomrvZREG3n8Q21aiMO6vOYdnYED8VE5Mzfrkvc1OrAnDNy1LDjLtXmCqdIkabO0V_FwnWLH5GX4evSP3_NsCN6iTPIdEDpZPAkA7u32Aqw7rkfOtsvJOY0LRRfYeG1lwKmjbdbEqq-PqSvEDi_pXCMhCAVauHv_0Q1x7JKpZjZvpOzJxhZp4JBKFkJGsEP2opLZG5kx8BGt29IUeHNmZPaLkNDaIoWXqUpttWuhc88evQR90TtCtj4tCBsbx__HM9rL6RedOxCSM.7uILekicamNTocDTlPaxyqPPIMHuWaLWu2og2p5fIA4&dib_tag=se&fpw=alm&keywords=vim+dishwasher+liquid&qid=1772535916&s=nowstore&sprefix=vim+dish%2Cnowstore%2C348&sr=1-5",
+                    "variant_label": "VIM 900 ml",
+                    "created_at": "2026-03-04 11:11:21",
+                    "is_enabled": 1,
+                    "auto_click": "900 ml"
+                }
+            ]
+        },
+        {
+            "id": 15,
+            "name": "Hand Wash",
+            "search_terms": "dettol hand wash liquid",
+            "brand_preferences": "Dettol,Fiama",
+            "category": "personal care",
+            "target_price": null,
+            "quantity": "1 pack",
+            "is_active": 0,
+            "created_at": "2026-03-01 15:28:16",
+            "updated_at": "2026-03-04 18:43:40",
+            "variants": [
+                {
+                    "id": 281,
+                    "product_id": 15,
+                    "platform": "blinkit",
+                    "url": "https://blinkit.com/prn/dettol-skincare-hand-wash-refill/prid/365718",
+                    "variant_label": "dettol-skincare-hand-wash-refill 675 ml",
+                    "created_at": "2026-03-04 18:41:18",
+                    "is_enabled": 1,
+                    "auto_click": ""
+                },
+                {
+                    "id": 282,
+                    "product_id": 15,
+                    "platform": "blinkit",
+                    "url": "https://blinkit.com/prn/dettol-liquid-hand-wash-refill-pouch-moisturizing-skincare/prid/400952",
+                    "variant_label": "dettol-liquid-hand-wash 1.35 ltr",
+                    "created_at": "2026-03-04 18:41:18",
+                    "is_enabled": 1,
+                    "auto_click": ""
+                },
+                {
+                    "id": 283,
+                    "product_id": 15,
+                    "platform": "bigbasket",
+                    "url": "https://www.bigbasket.com/pd/40160740/dettol-liquid-handwash-skincare-everyday-protection-ph-balanced-moisturising-15-l-refill/?nc=cl-prod-list&t_pos_sec=1&t_pos_item=1&t_s=Skincare+Liquid+Handwash+Refill",
+                    "variant_label": "Dettol Liquid Hand Wash 1.35 ltr",
+                    "created_at": "2026-03-04 18:41:18",
+                    "is_enabled": 1,
+                    "auto_click": "1.35 ltr"
+                },
+                {
+                    "id": 284,
+                    "product_id": 15,
+                    "platform": "bigbasket",
+                    "url": "https://www.bigbasket.com/pd/40196394/savlon-handwash-moisture-shield-15-l/?nc=cl-prod-list&t_pos_sec=1&t_pos_item=2&t_s=Moisture+Shield+Germ+Protection+Liquid+Handwash",
+                    "variant_label": "Savlon Moisture Shield Germ",
+                    "created_at": "2026-03-04 18:41:18",
+                    "is_enabled": 1,
+                    "auto_click": "1.3 L"
+                },
+                {
+                    "id": 285,
+                    "product_id": 15,
+                    "platform": "flipkart",
+                    "url": "https://www.flipkart.com/dettol-original-liquid-soap-hand-wash-refill-pouch/p/itm6597dc83ff27e?pid=HWSGNMYEP5R4G4HH&lid=LSTHWSGNMYEP5R4G4HHHS9Z6T&marketplace=FLIPKART&q=Dettol+Liquid+Hand+Wash+Refill+Pouch&store=g9b%2Fema%2Frhm%2Firj&srno=s_1_1&otracker=search&iid=fd7f8588-1091-45cd-ad74-054464d60c79.HWSGNMYEP5R4G4HH.SEARCH&ssid=hie1gxk2mo0000001772571295258&qH=00ab6b59bede90db&ov_redirect=true&ov_redirect=true",
+                    "variant_label": "",
+                    "created_at": "2026-03-04 18:41:18",
+                    "is_enabled": 1,
+                    "auto_click": ""
+                },
+                {
+                    "id": 286,
+                    "product_id": 15,
+                    "platform": "amazon",
+                    "url": "https://www.amazon.in/sspa/click?ie=UTF8&spc=MTo1NDg4MzUxOTI4OTcwOTI5OjE3NzI1NzEzMDA6c3BfYXRmOjMwMDgwOTk2ODI3NzMzMjo6MDo6&url=%2FDettol-Liquid-Refill-Original-1500%2Fdp%2FB01LNA2MQK%2Fref%3Dsr_1_1_in_f3_0o_fs_sspa%3Fdib%3DeyJ2IjoiMSJ9.hQdLg9HiQBNcDMjAeGh9jaN6KCrAnJIzZT3h3lBWLE8QN6nes1kLNfNoiaM92oHrHaIAUU9LOSLXjcTXHCDWysfizmLMBsJYYEyYhxozWRPwSTRr0fs9ka9YHMG-A3-uFK7ve-IWCrlNBMjnAQLEe5WNHmfT3lCjU2ejSHFaBJSYiSdLRNL8vWG4UYuu9f2I0c1O-FQKBDvDSOXX0dQTpeVyOmPTrMDLqssXajygsJRyr5rNIPoAU_F0OCmhYt760KK7T8GwFvt5OTltxy6PM7XGcPFN7tSM31MGFEykXHo.0F55ibe7qzmysP7JVMXH2XXG4o4XyUas4DzRLboPnV0%26dib_tag%3Dse%26keywords%3DDettol%2BLiquid%2BHand%2BWash%2BRefill%2BPouch%26qid%3D1772571300%26sr%3D8-1-spons%26aref%3D1txxffhclB%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=1txxffhclB&sp_cr=ZAZ",
+                    "variant_label": "",
+                    "created_at": "2026-03-04 18:41:18",
+                    "is_enabled": 1,
+                    "auto_click": ""
+                }
+            ]
+        },
+        {
+            "id": 16,
+            "name": "Toothbrush",
+            "search_terms": "colgate toothbrush",
+            "brand_preferences": "Colgate",
+            "category": "personal care",
+            "target_price": null,
+            "quantity": "1 pack",
+            "is_active": 0,
+            "created_at": "2026-03-01 15:28:16",
+            "updated_at": "2026-03-03 17:52:46",
+            "variants": []
+        },
+        {
+            "id": 18,
+            "name": "Fortune Kachi Ghani Pure Mustard Oil",
+            "search_terms": "fortune mustard oil 1 litre",
+            "brand_preferences": "Fortune",
+            "category": "oil",
+            "target_price": 140,
+            "quantity": "1 L",
+            "is_active": 0,
+            "created_at": "2026-03-02 15:30:52",
+            "updated_at": "2026-03-03 17:52:46",
+            "variants": [
+                {
+                    "id": 239,
+                    "product_id": 18,
+                    "platform": "blinkit",
+                    "url": "https://blinkit.com/prn/fortune-premium-kachi-ghani-pure-mustard-oil-910-g/prid/15907",
+                    "variant_label": "1L Bottle",
+                    "created_at": "2026-03-03 19:37:17",
+                    "is_enabled": 1,
+                    "auto_click": ""
+                },
+                {
+                    "id": 240,
+                    "product_id": 18,
+                    "platform": "zepto",
+                    "url": "https://www.zepto.com/pn/fortune-kachi-ghani-mustard-oil-bottle/pvid/d442ea2f-fd6c-45c9-8a02-44b6c9e74361",
+                    "variant_label": "1L Bottle",
+                    "created_at": "2026-03-03 19:37:17",
+                    "is_enabled": 1,
+                    "auto_click": ""
+                },
+                {
+                    "id": 241,
+                    "product_id": 18,
+                    "platform": "zepto",
+                    "url": "https://www.zepto.com/pn/fortune-premium-kachi-ghani-pure-mustard-oil-pouch/pvid/942ea818-7b51-4d3b-8040-430fa8b4c48a",
+                    "variant_label": "1L Pouch",
+                    "created_at": "2026-03-03 19:37:17",
+                    "is_enabled": 1,
+                    "auto_click": ""
+                },
+                {
+                    "id": 242,
+                    "product_id": 18,
+                    "platform": "bigbasket",
+                    "url": "https://www.bigbasket.com/pd/276756/fortune-fortune-premium-kachi-ghani-pure-mustard-oil-1l-pet-bottle/?nc=cl-prod-list&t_pos_sec=1&t_pos_item=1&t_s=Premium+Kachi+Ghani+Pure+Mustard+Oil",
+                    "variant_label": "1L PET Bottle",
+                    "created_at": "2026-03-03 19:37:17",
+                    "is_enabled": 1,
+                    "auto_click": ""
+                },
+                {
+                    "id": 243,
+                    "product_id": 18,
+                    "platform": "bigbasket",
+                    "url": "https://www.bigbasket.com/pd/40051744/fortune-fortune-premium-kachi-ghani-pure-mustard-oil-1-l-pouch/?nc=cl-prod-list&t_pos_sec=1&t_pos_item=2&t_s=Premium+Kachi+Ghani+Pure+Mustard+Oil",
+                    "variant_label": "1L Pouch",
+                    "created_at": "2026-03-03 19:37:17",
+                    "is_enabled": 1,
+                    "auto_click": ""
+                },
+                {
+                    "id": 244,
+                    "product_id": 18,
+                    "platform": "flipkart",
+                    "url": "https://www.flipkart.com/fortune-premium-kachi-ghani-pure-mustard-oil-pet-bottle/p/itm0af4b553d6f2c?pid=EDOET83CVGZJEVB5&lid=LSTEDOET83CVGZJEVB5LBZ3RH&marketplace=HYPERLOCAL&shopId=del_084_wh_hl_01",
+                    "variant_label": "1L PET Bottle",
+                    "created_at": "2026-03-03 19:37:17",
+                    "is_enabled": 1,
+                    "auto_click": ""
+                },
+                {
+                    "id": 245,
+                    "product_id": 18,
+                    "platform": "flipkart",
+                    "url": "https://www.flipkart.com/fortune-premium-kachi-ghani-pure-mustard-oil-pouch/p/itm7dd1f6df1d042?pid=EDOET83CGGHPBAAV&lid=LSTEDOET83CGGHPBAAVWLH6VI&marketplace=HYPERLOCAL&shopId=del_084_wh_hl_01",
+                    "variant_label": "1L Pouch",
+                    "created_at": "2026-03-03 19:37:17",
+                    "is_enabled": 1,
+                    "auto_click": ""
+                },
+                {
+                    "id": 246,
+                    "product_id": 18,
+                    "platform": "amazon",
+                    "url": "https://www.amazon.in/Fortune-Kachi-Ghani-Pure-Mustard/dp/B0757631XR/ref=sr_1_6_in_f3_0o_fs?crid=3N29N7HPY2E48&dib=eyJ2IjoiMSJ9.aOeV7xgtzt0UXZXe-GfOneenCpsX5Di0PO7X9OQvoQZGUaHc4L82aKfHrOz1X9IWJj9t7ud2HDnZUt1N-B8-Zex4RLkSJe-OxlCo0-TSynAu4eDDT1POAZR1xY-fLdIS-lxI7HH-7kaTyu5aACJqA0eG8cZOXk6x7LjoBdZeuHUujLcMpAjom5T2V9K9pyxwuO5ZXHtQrYTwa1k6QbIrC9JS0jRSg1B5xzZ8Fyy8JEEDYjkmuKdNhSe9ezepgaQ1Rx40bSwW07ZiTg8Ip6qPcZ-PbVseS-F5j3LRWHNKwvg.D3ZzriXFqfBA_5aTB0vIGGgXzEYQCoIqabXIEeLvASU&dib_tag=se&keywords=fortune+mustard+oil+1+litre&nsdOptOutParam=true&qid=1772341123&sprefix=forutune+mustard+%2Caps%2C384&sr=8-6",
+                    "variant_label": "1L PET Bottle",
+                    "created_at": "2026-03-03 19:37:17",
+                    "is_enabled": 1,
+                    "auto_click": ""
+                }
+            ]
+        },
+        {
+            "id": 19,
+            "name": "Fortune Mustard Oil",
+            "search_terms": "Mustard Oil",
+            "brand_preferences": null,
+            "category": "Oil",
+            "target_price": null,
+            "quantity": "1",
+            "is_active": 0,
+            "created_at": "2026-03-03 14:37:41",
+            "updated_at": "2026-03-04 18:33:08",
+            "variants": [
+                {
+                    "id": 247,
+                    "product_id": 19,
+                    "platform": "blinkit",
+                    "url": "https://blinkit.com/prn/fortune-premium-kachi-ghani-pure-mustard-oil-910-g/prid/15907",
+                    "variant_label": "fortune-kachi-ghani-mustard-oil-bottle 1L",
+                    "created_at": "2026-03-03 19:37:49",
+                    "is_enabled": 1,
+                    "auto_click": ""
+                },
+                {
+                    "id": 248,
+                    "product_id": 19,
+                    "platform": "zepto",
+                    "url": "https://www.zepto.com/pn/fortune-kachi-ghani-mustard-oil-bottle/pvid/d442ea2f-fd6c-45c9-8a02-44b6c9e74361",
+                    "variant_label": "fortune-kachi-ghani-mustard-oil-bottle 1L",
+                    "created_at": "2026-03-03 19:37:49",
+                    "is_enabled": 1,
+                    "auto_click": ""
+                },
+                {
+                    "id": 249,
+                    "product_id": 19,
+                    "platform": "bigbasket",
+                    "url": "https://www.bigbasket.com/pd/276756/fortune-fortune-premium-kachi-ghani-pure-mustard-oil-1l-pet-bottle/?nc=cl-prod-list&t_pos_sec=1&t_pos_item=1&t_s=Premium+Kachi+Ghani+Pure+Mustard+Oil",
+                    "variant_label": "1 L",
+                    "created_at": "2026-03-03 19:37:49",
+                    "is_enabled": 1,
+                    "auto_click": ""
+                },
+                {
+                    "id": 250,
+                    "product_id": 19,
+                    "platform": "flipkart",
+                    "url": "https://www.flipkart.com/fortune-premium-kachi-ghani-pure-mustard-oil-pet-bottle/p/itm0af4b553d6f2c?pid=EDOET83CVGZJEVB5&lid=LSTEDOET83CVGZJEVB5LBZ3RH&marketplace=HYPERLOCAL&shopId=del_084_wh_hl_01",
+                    "variant_label": "Fortune-Kachi-Ghani-Pure-Mustard 1L",
+                    "created_at": "2026-03-03 19:37:49",
+                    "is_enabled": 1,
+                    "auto_click": ""
+                },
+                {
+                    "id": 251,
+                    "product_id": 19,
+                    "platform": "amazon",
+                    "url": "https://www.amazon.in/Fortune-Kachi-Ghani-Pure-Mustard/dp/B0757631XR/ref=sr_1_6_in_f3_0o_fs?crid=3N29N7HPY2E48&dib=eyJ2IjoiMSJ9.aOeV7xgtzt0UXZXe-GfOneenCpsX5Di0PO7X9OQvoQZGUaHc4L82aKfHrOz1X9IWJj9t7ud2HDnZUt1N-B8-Zex4RLkSJe-OxlCo0-TSynAu4eDDT1POAZR1xY-fLdIS-lxI7HH-7kaTyu5aACJqA0eG8cZOXk6x7LjoBdZeuHUujLcMpAjom5T2V9K9pyxwuO5ZXHtQrYTwa1k6QbIrC9JS0jRSg1B5xzZ8Fyy8JEEDYjkmuKdNhSe9ezepgaQ1Rx40bSwW07ZiTg8Ip6qPcZ-PbVseS-F5j3LRWHNKwvg.D3ZzriXFqfBA_5aTB0vIGGgXzEYQCoIqabXIEeLvASU&dib_tag=se&keywords=fortune+mustard+oil+1+litre&nsdOptOutParam=true&qid=1772341123&sprefix=forutune+mustard+%2Caps%2C384&sr=8-6",
+                    "variant_label": "Fortune-Kachi-Ghani-Pure-Mustard 1L",
+                    "created_at": "2026-03-03 19:37:49",
+                    "is_enabled": 1,
+                    "auto_click": ""
+                }
+            ]
+        }
+    ]
+}
