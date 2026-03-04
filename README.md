@@ -1,10 +1,8 @@
 # 🛒 SastaSabse — Smart Grocery Savings
 
-SastaSabse ("Cheapest of All") is a powerful, privacy-first local web application and Chrome Extension combo designed to track, compare, and alert you on grocery prices across India's top quick-commerce platforms. 
+SastaSabse ("Cheapest of All") is a powerful, privacy-first local web application and Chrome Extension combo designed to track, compare, and alert you on grocery prices across India's top quick-commerce platforms.
 
-Built with Vanilla JavaScript, Node.js, SQLite, and a companion Chrome Extension, SastaSabse bypasses aggressive bot-protection and CAPTCHAs by leveraging your **active, authenticated browser sessions** to pull real-time, hyperlocal pricing.
-
-![SastaSabse Price Comparison UI](assets/ui_screenshot.png)
+Built with Vanilla JavaScript, **Bun**, SQLite, and a companion Chrome Extension, SastaSabse bypasses aggressive bot-protection and CAPTCHAs by leveraging your **active, authenticated browser sessions** to pull real-time, hyperlocal pricing.
 
 ---
 
@@ -20,12 +18,12 @@ Built with Vanilla JavaScript, Node.js, SQLite, and a companion Chrome Extension
 
 ---
 
-## 🏗️ Architecture overview
+## 🏗️ Architecture Overview
 
 The application is split into three main components that communicate with each other:
 
 1. **The Web App (Frontend/UI):** A lightweight Vanilla HTML/CSS/JS frontend served via Vite. This is your command center for managing products, viewing price comparisons, and seeing optimal cart splits.
-2. **The Backend Server (Node.js + SQLite):** Handles database storage (CRUD operations for products, platform URLs, and price history logs). Also manages background Cron schedules for regular price checks.
+2. **The Backend Server (Bun + SQLite):** Handles database storage (CRUD operations for products, platform URLs, and price history logs). Also manages background Cron schedules for regular price checks. Runs natively on Bun for fast startup and built-in SQLite support.
 3. **The Chrome Extension (The Scraper Engine):** The heart of SastaSabse. Because quick-commerce platforms heavily restrict automated API calls and headless browsers, the SastaSabse extension listens for scraping requests from the UI, silently opens background tabs in your existing browser window, extracts the live pricing data using DOM selectors, and returns the data to the backend.
 
 ---
@@ -33,33 +31,33 @@ The application is split into three main components that communicate with each o
 ## 🚀 Installation & Setup
 
 ### Prerequisites
-- [Node.js](https://nodejs.org/) (v16 or higher)
+- [Bun](https://bun.sh/) (v1.0 or higher) — install via `curl -fsSL https://bun.sh/install | bash`
 - Google Chrome browser
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/nepolean463/sastasabse.git
-cd sastasabse
+git clone https://github.com/nepolean463/sastasabse-bun.git
+cd sastasabse-bun
 ```
 
 ### 2. Install Dependencies
 ```bash
-npm install
+bun install
 ```
 
 ### 3. Load the Chrome Extension
 1. Open Google Chrome and navigate to `chrome://extensions/`.
 2. Enable **"Developer mode"** in the top right corner.
-3. Click **"Load unpacked"** and select the `/extension` folder from your cloned `sastasabse` directory.
+3. Click **"Load unpacked"** and select the `/extension` folder from your cloned `sastasabse-bun` directory.
 4. Note: Leave the extension enabled; it must be running for the SastaSabse web app to scrape prices successfully.
 
 ### 4. Start the Application
 ```bash
-npm run dev
+bun dev
 ```
-This command uses `concurrently` to start both the Node.js backend server (`http://localhost:3000`) and the Vite frontend dev server (`http://localhost:5173`).
+This command uses `concurrently` to start both the Bun backend server (`http://localhost:3000`) and the Vite frontend dev server (`http://localhost:5173`).
 
-5. Open your browser and navigate to `http://localhost:5173`. 
+5. Open your browser and navigate to `http://localhost:5173`.
 
 ---
 
@@ -100,8 +98,8 @@ All extension scraping logic is located in `/extension/background.js` and `/exte
 
 ## 🤝 Contributing
 
-Contributions, issues, and feature requests are welcome! 
-Feel free to check [issues page](https://github.com/nepolean463/sastasabse/issues). 
+Contributions, issues, and feature requests are welcome!
+Feel free to check the [issues page](https://github.com/nepolean463/sastasabse-bun/issues).
 
 ## 📝 License
 MIT License.
